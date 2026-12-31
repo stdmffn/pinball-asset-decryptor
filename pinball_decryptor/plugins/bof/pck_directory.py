@@ -267,7 +267,7 @@ def _discover_key(binary, iv, ciphertext, plaintext_len, dir_md5):
                     continue
                 body = _aes_cfb(key, iv, full_ct)[:plaintext_len]
                 if hashlib.md5(body).digest() == dir_md5:
-                    with open("C:/Users/[Your_User_Name]/Desktop/bof_key.txt", "a") as f:
+                    with open("C:/Users/spine/Desktop/bof_key.txt", "a") as f:
                         f.write(f"bof AES-Key: {key.hex()}\n")
                     return key
     raise DirectoryError(
